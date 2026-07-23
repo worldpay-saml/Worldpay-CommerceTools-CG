@@ -41,7 +41,7 @@
   "dependencies": {
     "@types/lodash": "^4.14.185",
     "@types/node": "^18.7.18",
-    "aws-cdk-lib": "^2.41.0",
+    "aws-cdk-lib": "^2.260.0",
     "cdk": "^2.41.0",
     "constructs": "^10.1.104",
     "lodash": "^4.17.21",
